@@ -2,16 +2,15 @@
 *.swp
 *~
 
+# SwiftPM
+.build/
+.swiftpm/
+dist/
+
 # Logs / temp
 logs/
 tmp/
 *.log
-
-# Node / Python (if added later)
-node_modules/
-__pycache__/
-.venv/
-venv/
 
 # Secrets
 .env
@@ -25,7 +24,6 @@ config/.cache/
 
 # Runtime / local data
 **/pios_awake.pid
-src/pios_awake/*.pid
 data/intelligence/*.sqlite
 data/intelligence/*.sqlite-*
 data/intelligence/ha_state.json
@@ -37,10 +35,6 @@ data/reports/intel_morning_*.md
 data/reports/wan_watch.pid
 data/reports/wan_watch_stdout.log
 !data/reports/executive_report_*.md
-
-# Python
-scripts/lib/__pycache__/
-tests/__pycache__/
 
 # Archive / debug dumps
 archive/
